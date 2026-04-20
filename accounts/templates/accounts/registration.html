@@ -1,0 +1,17 @@
+{% extends "accounts/base_auth.html" %}
+
+{% block title %}
+    Registration
+{% endblock %}
+
+{% block content %}
+    <h1>Register</h1>
+    {% csrf_token %}
+
+    {{form.as_p}}
+
+    <input type="button" value="submit" />
+
+    <p>Already have an Account? <a href="{% url "login" %}">Click Here!</a></p>
+{% endblock %}
+
